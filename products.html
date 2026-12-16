@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | Libas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+<header id="site-header"></header>
+<main class="wrap">
+<h1>Shop</h1>
+<div class="filters">
+<label>Search<input id="f-q" type="search" placeholder="Hoodie, jeans..."></label>
+<label>Category<select id="f-cat"><option value="">All</option><option value="men">Men</option><option value="women">Women</option><option value="kids">Kids</option></select></label>
+<label>Size<select id="f-size"><option value="">Any</option></select></label>
+<label>Max price: <output id="f-out"></output><input id="f-price" type="range" min="1000" max="8000" step="100" value="8000"></label>
+<label>Sort<select id="f-sort"><option value="new">Newest</option><option value="asc">Price, low to high</option><option value="desc">Price, high to low</option></select></label>
+</div>
+<p class="muted" id="count"></p><div class="grid" id="grid"></div>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
